@@ -112,11 +112,26 @@
   transform: none;
 }
 
-/* Hero word-by-word reveal */
-.word {
-  display: inline-block;
+/* Hero word-by-word reveal: .word for inline words, .rise for block elements */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+    filter: blur(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+.word,
+.rise {
   animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
   animation-delay: calc(var(--i, 0) * 70ms + 80ms);
+}
+.word {
+  display: inline-block;
 }
 
 /* ------------------------------------------------------------------

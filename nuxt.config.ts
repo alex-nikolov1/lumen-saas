@@ -18,6 +18,9 @@ export default defineNuxtConfig({
 
   css: ['~/assets/css/main.css'],
 
+  // Flat component names (<HeroSection>, not <SectionsHeroSection>).
+  components: [{ path: '~/components', pathPrefix: false }],
+
   app: {
     // Route-level page transition; styles live in main.css and are
     // disabled under prefers-reduced-motion.
