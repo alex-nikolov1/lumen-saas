@@ -40,7 +40,7 @@ const after = (n: number) => ({ '--i': i + n })
       </span>
     </h1>
 
-    <p class="rise mx-auto mt-5 max-w-[580px] text-base leading-relaxed text-muted sm:mt-6 sm:text-[19px]" :style="after(0)">
+    <p class="rise-lcp mx-auto mt-5 max-w-[580px] text-base leading-relaxed text-muted sm:mt-6 sm:text-[19px]">
       Lumen connects every channel, finds what's driving growth, and tells your team what to do next — in plain English.
     </p>
 

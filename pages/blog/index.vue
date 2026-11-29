@@ -38,7 +38,7 @@ const formatDate = (iso: string) =>
             :alt="post.cover.alt"
             width="800"
             height="450"
-            sizes="100vw md:50vw lg:400px"
+            sizes="xs:100vw md:50vw lg:400px"
             format="webp"
             :loading="i === 0 ? 'eager' : 'lazy'"
             :fetchpriority="i === 0 ? 'high' : 'auto'"

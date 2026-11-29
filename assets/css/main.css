@@ -133,6 +133,21 @@
 .word {
   display: inline-block;
 }
+/* The hero paragraph is the LCP element on mobile. Chrome ignores opacity:0
+   elements as LCP candidates until they fade in, so a staggered fade would
+   push LCP back by the delay. It slides in from its painted state instead:
+   visible (and counted) at first paint, still part of the choreography. */
+@keyframes rise-lcp {
+  from {
+    transform: translateY(14px);
+  }
+  to {
+    transform: none;
+  }
+}
+.rise-lcp {
+  animation: rise-lcp 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
 
 /* ------------------------------------------------------------------
    Page transitions (app.pageTransition in nuxt.config.ts)
