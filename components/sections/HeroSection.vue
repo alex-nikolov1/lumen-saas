@@ -30,7 +30,7 @@ const after = (n: number) => ({ '--i': i + n })
 
     <h1
       id="hero-title"
-      class="mx-auto mt-6 max-w-[920px] text-balance text-[40px] font-extrabold leading-[1.04] tracking-[-0.045em] sm:mt-7 sm:text-6xl lg:text-[76px] lg:leading-[1.02]"
+      class="mx-auto mt-6 max-w-[920px] text-balance text-[36px] font-extrabold leading-[1.04] tracking-[-0.045em] sm:mt-7 sm:text-6xl lg:text-[76px] lg:leading-[1.02]"
     >
       <span v-for="(line, li) in headline" :key="li" class="block" :class="line.gradient && 'pb-1'">
         <template v-for="(word, wi) in line.words" :key="word.i">
